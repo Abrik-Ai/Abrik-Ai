@@ -3,7 +3,7 @@
 AI Engineering student at Cyprus International University.
 I build LLM agents and the Python backends behind them, and I test them properly.
 
-![Typing](https://readme-typing-svg.demolab.com?lines=Python+%7C+Java+%7C+C%2B%2B;FastAPI+%2B+LangGraph;Open+to+software+internships)
+![Typing](https://readme-typing-svg.demolab.com?width=600&lines=Python+%7C+Java+%7C+C%2B%2B;FastAPI+%2B+LangGraph;Open+to+AI+%2F+Software+Engineering+internships)
 
 **Now:** working on RAG for a smart-campus AI agent
 
@@ -17,6 +17,8 @@ I build LLM agents and the Python backends behind them, and I test them properly
 **Backend:** FastAPI · PostgreSQL · Docker  
 **AI:** LangGraph · PyTorch  
 **Tools:** Git · Linux · pytest
+
+![Skills](https://skillicons.dev/icons?i=py,java,cpp,cs,fastapi,postgres,docker,pytorch,git,linux)
 
 ### Contact
 [LinkedIn](https://linkedin.com/in/abror-dodobaev-a023a7317) · dodobaevabror777@gmail.com
