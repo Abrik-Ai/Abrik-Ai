@@ -3,7 +3,7 @@
 AI Engineering student at Cyprus International University.
 I build LLM agents and the Python backends behind them, and I test them properly.
 
-![Typing](https://readme-typing-svg.demolab.com?width=600&lines=Python+%7C+Java+%7C+C%2B%2B;FastAPI+%2B+LangGraph;Open+to+AI+%2F+Software+Engineering+internships)
+![Typing](https://readme-typing-svg.demolab.com?color=8B5CF6&width=600&lines=Python+%7C+Java+%7C+C%2B%2B;FastAPI+%2B+LangGraph;Open+to+AI+%2F+Software+Engineering+internships)
 
 **Now:** working on RAG for a smart-campus AI agent
 
@@ -22,3 +22,5 @@ I build LLM agents and the Python backends behind them, and I test them properly
 
 ### Contact
 [LinkedIn](https://linkedin.com/in/abror-dodobaev-a023a7317) · dodobaevabror777@gmail.com
+
+![Snake](https://raw.githubusercontent.com/Abrik-Ai/Abrik-Ai/output/snake.svg)
