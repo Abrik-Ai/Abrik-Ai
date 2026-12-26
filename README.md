@@ -13,7 +13,7 @@ I build LLM agents and the Python backends behind them, and I test them properly
 - [Licence-Plate & Road-Sign OCR](https://github.com/Abrik-Ai/amd-ocr-challenge): vision-model OCR service in Docker, built for the AMD AI League
 
 ### Skills
-**Languages:** Python · Java · C · C++ · C#
+**Languages:** Python · Java · C · C++ · C#  
 **Backend:** FastAPI · PostgreSQL · Docker  
 **AI:** LangGraph · PyTorch  
 **Tools:** Git · Linux · pytest
