@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Abror 👋
 
-<!--
-**Abrik-Ai/Abrik-Ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineering student at Cyprus International University.
+I build LLM agents and the Python backends behind them, and I test them properly.
 
-Here are some ideas to get you started:
+![Typing](https://readme-typing-svg.demolab.com?lines=Python+%7C+Java+%7C+C%2B%2B;FastAPI+%2B+LangGraph;Open+to+software+internships)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Now:** working on RAG for a smart-campus AI agent
+
+### Projects
+- [Smart-building assistant](https://github.com/Abrik-Ai/SmartZen-Internship): LangGraph agent on FastAPI that answers room, schedule and policy questions
+- [Factory Defect Copilot](https://github.com/Team-X-ciu/amd-hackathon): finds PCB defects and explains them, built for the AMD Developer Hackathon
+- [Licence-Plate & Road-Sign OCR](https://github.com/Abrik-Ai/amd-ocr-challenge): vision-model OCR service in Docker, built for the AMD AI League
+
+### Skills
+**Languages:** Python · Java · C++ · C#  
+**Backend:** FastAPI · PostgreSQL · Docker  
+**AI:** LangGraph · PyTorch  
+**Tools:** Git · Linux · pytest
+
+### Contact
+[LinkedIn](https://linkedin.com/in/abror-dodobaev-a023a7317) · dodobaevabror777@gmail.com
